@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Richa Gupta | Academic Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#1f3c88;
+    --accent:#4b7bec;
+    --light:#f5f7fb;
+    --dark:#222;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    background:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+nav h2{
+    color:var(--primary);
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:500;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+section{
+    padding:100px 8%;
+    min-height:100vh;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:var(--primary);
+}
+
+.hero span{
+    color:var(--accent);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:var(--primary);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:var(--accent);
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+h2.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:32px;
+    color:var(--primary);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:var(--primary);
+    color:white;
+}
+
+@media(max-width:768px){
+    .hero{
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>Dr. Richa Gupta</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Professor & <span>Dean CSE</span></h1>
+        <p>
+            27+ Years of Academic Excellence in Computer Science, 
+            Research, Accreditation (NAAC/NBA), and Student Development.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            Ph.D. in Computer Engineering with expertise in Computer Architecture,
+            Operating Systems, and Parallel Computing. Passionate about academic
+            leadership, research innovation, and skill development initiatives.
+        </p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Education</h3>
+            <p>Ph.D. – DAVV (2011)</p>
+            <p>M.Tech – Computer Science (2004)</p>
+            <p>M.Sc – Electronics (1997)</p>
+        </div>
+        <div class="card">
+            <h3>Specializations</h3>
+            <p>Computer Architecture</p>
+            <p>Operating Systems</p>
+            <p>Parallel Computing</p>
+        </div>
+    </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Professor & Dean CSE</h3>
+            <p>Indore Institute of Science & Technology (2023–Present)</p>
+        </div>
+        <div class="card">
+            <h3>Dean Academics</h3>
+            <p>Shivajirao Kadam Institute of Technology (2022–2023)</p>
+        </div>
+        <div class="card">
+            <h3>Professor & Director</h3>
+            <p>SDBCT (2021–2022)</p>
+        </div>
+        <div class="card">
+            <h3>Reader & HOD</h3>
+            <p>SDBCE (2009–2016)</p>
+        </div>
+    </div>
+</section>
+
+<!-- Research -->
+<section id="research">
+    <h2 class="section-title">Research & Publications</h2>
+    <div class="card">
+        <ul>
+            <li>Replacement Algorithm for Shared L2 Cache – WorldSUAS 2025</li>
+            <li>Driver Drowsiness Detection – 2024</li>
+            <li>AccessEdu: Inclusive E-Learning – 2025</li>
+            <li>Multiple IEEE Indexed Research Papers (2009–2013)</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2 class="section-title">Achievements</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>NPTEL STAR Award</h3>
+            <p>March 2025</p>
+        </div>
+        <div class="card">
+            <h3>NAAC/NBA Accreditation Work</h3>
+            <p>Academic Leadership Contribution</p>
+        </div>
+        <div class="card">
+            <h3>IIT Bombay Remote Center</h3>
+            <p>Established & Coordinated</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+        <p><strong>Email:</strong> richa_tg@rediffmail.com</p>
+        <p><strong>Phone:</strong> 9755647074</p>
+        <p><strong>Location:</strong> Indore, India</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Dr. Richa Gupta | Academic Portfolio
+</footer>
+
+</body>
+</html>
